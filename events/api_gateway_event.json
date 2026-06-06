@@ -1,0 +1,10 @@
+{
+  "httpMethod": "GET",
+  "path": "/users/123",
+  "headers": {"Content-Type": "application/json", "Authorization": "Bearer test-token"},
+  "queryStringParameters": {"include": "profile"},
+  "pathParameters": {"id": "123"},
+  "requestContext": {"requestId": "test-123", "stage": "prod"},
+  "body": null,
+  "isBase64Encoded": false
+}
